@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punto de letra Veterinaria</title>
+  <style>
+    /* ESTILOS GENERALES */
+    body {
+      background-color: #aeb9f2;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header h1 {
+      color: rgb(57, 10, 89);
+      text-align: center;
+      text-decoration: underline;
+      margin: auto;
+      text-shadow: 2px 2px 6px #bdb6e3;
+    }
+
+    img[alt="Logo"] {
+      width: 100%;
+      height: 100%;
+      border-radius: 80px;
+      margin: 20px 0;
+    }
+
+    h2 {
+      color: rgb(57, 10, 89);
+      text-align: center;
+      text-shadow: 2px 2px 6px #bdb6e3;
+      border-bottom: 3px solid rgb(57, 10, 89);
+      padding-bottom: 5px;
+    }
+
+    a {
+      text-decoration: none;
+      color: rgb(57, 10, 89);
+    }
+
+    a:hover {
+      color: rgb(255, 255, 255);
+      background-color: #390a59;
+      border-radius: 5px;
+      padding: 5px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    nav td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    main p {
+      width: 60%;
+      margin: 20px auto;
+      text-align: justify;
+      font-size: 18px;
+    }
+
+    section#GALERIA img {
+      border: 5px solid rgb(57, 10, 89);
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      margin: 20px auto;
+      font-size: 14px;
+      color: rgb(57, 10, 89);
+      background-color: #f1dddd;
+      padding: 10px;
+    }
+
+    /* SECCIÓN CONTACTO */
+    #CONTACTO {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      align-items: flex-start;
+      padding: 20px;
+    }
+
+    #CONTACTO .mapa {
+      flex: 1 1 400px;
+      max-width: 600px;
+      height: 450px;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    #CONTACTO .mapa iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 10px;
+    }
+
+    #CONTACTO .contacto {
+      flex: 1 1 300px;
+      max-width: 500px;
+      padding: 30px;
+      background-color: #390a59;
+      border-radius: 12px;
+      color: #ffffff;
+      box-sizing: border-box;
+    }
+
+    .contacto h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .contacto p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    form .campo {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 8%;
+      font-size: 14;
+      border: none;
+      border-radius: 5;
+      box-sizing: border-box;
+    }
+
+    form textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    form button {
+      background-color: #ffffff;
+      color: #390a59;
+      border: none;
+      padding: 10px 20px;
+      margin-right: 10px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    form button:hover {
+      background-color: #d6c7ec;
+    }
+  </style>
+</head>
+
+
+<body>
+    <header id="INICIO">
+        <table style="margin: 0 auto; width: 60%; text-align: center;">
+            <tr>
+                <td style="width: 200px;">
+                    <img src="img/Punto de letra.gif" alt="Logo" width="200">
+                </td>
+                <td>
+                    <h1>PUNTO DE LETRA VETERINARIA</h1>
+                    <hr>
+                </td>
+            </tr>
+        </table>
+    </header>
+    <nav>
+        <table style="margin: 0 auto; width: 60%;">
+            <tbody>
+                <tr>
+                    <td>
+                        <h2><a href="#INICIO">INICIO</a></h2>
+                    </td>
+                    <td>
+                        <h2><a href="#HISTORIA">HISTORIA</a></h2>
+                    </td>
+                    <td>
+                        <h2><a href="#SERVICIOS">SERVICIOS</a></h2>
+                    </td>
+                    <td>
+                        <h2><a href="#GALERIA">GALERIA</a></h2>
+                    </td>
+                    <td>
+                        <h2><a href="#CONTACTO">CONTACTO</a></h2>
+                    </td>
+                    <hr>
+                </tr>
+            </tbody>
+        </table>
+    </nav>
+    <main>
+        <hr>
+        <img src="img/Punto de letra Veterinariabanner.gif" alt="banner Veterinaria">
+        <hr>
+        <section id="HISTORIA">
+            <h2>
+                HISTORIA
+            </h2>
+        </section>
+
+        <table style="margin: 0 auto; width: 80%; vertical-align: top;">
+            <tr>
+                <td style="width: 320px; vertical-align: top;">
+                    <img src="img/veterinariaas.jpg" alt="Veterinario" width="300" style="margin: 20px;">
+                </td>
+                <td style="vertical-align: top;">
+                    <p>
+                        <strong>
+                            Punto de Letra Veterinaria nació en el corazón de Medellín, Colombia, inspirada por la
+                            historia personal de Camila Guerrero. Desde niña, Camila sintió una conexión especial con
+                            los animales, especialmente con su perro Rocky, quien la acompañó en momentos difíciles y le
+                            enseñó el valor de la lealtad y el amor incondicional. Cuando Rocky enfermó, Camila
+                            descubrió la importancia de una atención veterinaria cálida y profesional, pero también notó
+                            que muchos lugares carecían de ese toque humano que tanto necesitaba.
+                            <br><br>
+                            Motivada por esa experiencia, Camila decidió fundar Punto de Letra, un espacio donde cada
+                            mascota es tratada como parte de la familia. Aquí, no solo se atienden enfermedades, sino
+                            que se celebran historias, se consuelan pérdidas y se comparten alegrías. El equipo de Punto
+                            de Letra está formado por personas que creen que la salud animal va más allá de la medicina:
+                            es empatía, escucha y compromiso.
+                            <br><br>
+                            A lo largo de los años, la veterinaria ha sido testigo de reencuentros emocionantes,
+                            recuperaciones milagrosas y despedidas llenas de gratitud. Cada cliente y cada mascota dejan
+                            una huella única, y juntos han construido una comunidad donde el respeto y el cariño son la
+                            base de todo. Punto de Letra Veterinaria sigue creciendo, guiada por el sueño de Camila y el
+                            recuerdo de Rocky, convencida de que cada vida animal merece ser cuidada con dedicación y
+                            amor verdadero.
+                        </strong>
+                    </p>
+                </td>
+            </tr>
+            <hr>
+        </table>
+        <hr>
+        <br>
+        <tbody>
+            <tr>
+                <td>
+                    <section id="SERVICIOS">
+                        <h2>
+                            SERVICIOS
+                        </h2>
+                    </section>
+                </td>
+            </tr>
+            <img src="img/1.png" alt="Servicios Veterinaria" width="600">
+            <img src="img/2.png" alt="servicios Veterinaria" width="600">
+
+        </tbody>
+        <hr>
+        <section id="GALERIA">
+            <h2>GALERIA</h2>
+            <table style="margin: 0 auto; width: 80%;">
+                <tbody>
+                    <tr>
+                        <td colspan="3" style="text-align: center;">
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: center;">
+                            <img src="img/Radiologia.jpg" alt="Veterinario" width="250"
+                                style="height: 180px; object-fit: cover; margin: 10px;">
+                        </td>
+                        <td style="text-align: center;">
+                            <img src="img/adopcion.jpg" alt="Veterinario" width="250"
+                                style="height: 180px; object-fit: cover; margin: 10px;">
+                        </td>
+                        <td style="text-align: center;">
+                            <img src="img/Lavado.jpg" alt="Veterinario" width="250"
+                                style="height: 180px; object-fit: cover; margin: 10px;">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+      <h2>CONTACTO</h2>
+     <section id="CONTACTO">
+      
+    <div class="mapa">
+      
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15862.631831407483!2d-75.55968520659182!3d6.30858839708961!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses!2sco!4v1756738921693!5m2!1ses!2sco"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+    <div class="contacto"> 
+        <h1>Contacto</h1>
+        <p>Si tienes alguna pregunta o deseas agendar una cita, no dudes en contactarnos a través del siguiente formulario:</p>
+        <form action="#" method="post">
+            <div class="campo">
+                <label for="Nombre">Nombre Completo</label>
+                <input type="text" name="Nombre" id="Nombre" placeholder="Ingrese su Nombre" required>
+            </div>
+            <div class="campo">
+                <label for="Email">Correo electrónico</label>
+                <input type="email" name="Email" id="email" placeholder="Ingrese su Email" required>
+            </div>
+            <div class="campo">
+                <label for="Telefono">Teléfono</label>
+                <input type="number" name="Telefono" id="telefono" placeholder="Ingrese su Teléfono" required>
+            </div>
+            <div class="campo">
+                <label for="Mensaje">Mensaje</label>
+                <textarea name="Mensaje" id="mensaje" placeholder="Escriba su Mensaje" required></textarea>
+            </div>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </div>
+</section>
+
+
+    </main>
+    <footer>
+        <a href="#INICIO">Volver arriba</a>
+        <hr>
+        <p>&copy; 2025 Punto de Letra Veterinaria. Todos los derechos reservados. Hecho por santiago Mora</p>
+</body>
+
+</html>
+
+
